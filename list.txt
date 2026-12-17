@@ -2861,6 +2861,7 @@ iipdigital.usembassy.gov
 ||lzmtnews.org
 ||leonardo.ai
 !--------------------MM-------------------------
+||mobilism.org
 ||my-formosa.com.tw
 ||moneynet.com.tw
 ||master-insight.com
